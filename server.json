@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/mandados_prisao-mcp",
+  "title": "Mandados de Prisão (CNJ)",
+  "description": "Checks for open arrest warrants in the CNJ national database for a person, from the CPF and name. Pl",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/mandados_prisao-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_mandados_prisao"
+    }
+  ]
+}
